@@ -1,0 +1,53 @@
+.anchor-test-figures {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  margin: 1.5rem 0;
+}
+.anchor-test-figures-preview {
+  display: block;
+  width: min(100%, 285px);
+}
+.anchor-test-figures-preview svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.anchor-test-figures figcaption {
+  flex: 1 1 17rem;
+  max-width: 52ch;
+  color: var(--muted);
+}
+.anchor-test-figures figcaption strong,
+.anchor-test-figures figcaption a {
+  display: block;
+}
+.anchor-test-figures figcaption strong {
+  color: var(--accent);
+}
+.anchor-test-figures figcaption a {
+  margin-top: .35rem;
+}
+
+.conference-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.0625rem;
+  line-height: 1.45;
+}
+
+.ksce-record {
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+}
+.ksce-record h3 {
+  max-width: 70ch;
+  margin: .4rem 0;
+  font-size: 1.0625rem;
+}
+.ksce-record h3 + p {
+  margin: .5rem 0;
+  color: var(--muted);
+}

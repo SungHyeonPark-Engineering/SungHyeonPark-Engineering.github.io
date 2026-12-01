@@ -20,8 +20,8 @@ English titles in the CV dated November 13, 2026. The low-temperature flexural/C
 co-authorship planned; no author order or submission status is asserted.
 
 The four leading topics link to detailed project pages. Complementary ground-anchor
-experience has a separate page; its conference records and the home-page conference
-outputs are preserved in inert HTML templates and are not displayed. Each detail page
+experience is linked from the home page’s Background section. Its detail page
+shows test photographs from the public 2026 KGS poster and links to conference materials. Each detail page
 has an English file and a matching `-ko.html` file:
 
 - `low-temperature-binder.html`
@@ -40,17 +40,14 @@ without JavaScript. `styles.css` also supports the existing `privacy.html` page.
 
 Descriptions distinguish direct testing from support, personal participation from
 project periods, and published/presented work from planned outputs. The public
-standardization description is limited to proposal preparation support. The October 2026 KSCE
-conference entry is explicitly planned and must not be relabeled as completed
-without confirmation.
+standardization description is limited to proposal preparation support. Completed presentations are identified as conference outputs.
 
 Journal titles, author order, corresponding-author marks, and DOI links retain the
 official records. The four public KGS paper/poster PDFs retain their original page
 contents; document titles and authors are recorded in PDF metadata. Each conference
 has its own record and full-poster thumbnail, preserved with the original content.
-Conference cards, the planned conference entry, and academic-presentation gallery
-navigation/guide are hidden in inert HTML templates in both languages. No script
-activates these templates. Existing public PDF asset URLs are unchanged.
+The ground-anchor detail pages display the KGS poster cards. The original home-page
+conference templates and the academic-presentation gallery templates remain inactive.
 
 As of November 16, 2026, the CV is available upon request by email only.
 The public CV download link and `assets/sunghyeon-park-cv.pdf` were removed at the
