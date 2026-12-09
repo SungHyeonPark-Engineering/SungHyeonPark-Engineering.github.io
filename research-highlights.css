@@ -1,0 +1,35 @@
+.research-card-grid .research-note { grid-column: 1 / -1; }
+.research-card-grid .research-note p:last-child { margin-bottom: 0; }
+.conference-heading, #posters { scroll-margin-top: 100px; }
+@media (min-width: 961px) {
+  .conference-grid > .conference-card:first-child:nth-last-child(3) {
+    grid-column: 1 / -1;
+    grid-template-columns: 136px minmax(0, 1fr);
+    gap: 24px;
+    align-items: center;
+  }
+  .conference-grid > .conference-card:first-child .document-links { flex-wrap: wrap; }
+}
+.geotechnical { border-top: 1px solid var(--border); padding-top: 2.5rem; }
+.geotechnical > p { max-width: 74ch; }
+.geotechnical .gallery-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+.geotechnical .photo-link img { height: clamp(270px, 32vw, 410px); object-fit: contain; }
+.geotechnical .poster-feature { display: grid; grid-template-columns: 1fr 1fr; align-items: center; margin: 1rem 0 1.5rem; scroll-margin-top: 100px; }
+.geotechnical .poster-feature .photo-link img { height: min(68vh, 650px); }
+.geotechnical .test-overview .photo-link img { height: auto; max-height: none; }
+.poster-heading { scroll-margin-top: 100px; }
+.geotechnical .poster-feature figcaption { padding: clamp(20px, 4vw, 54px); }
+.geotechnical .poster-feature .eyebrow { display: block; margin-bottom: .8rem; }
+.geotechnical .gallery-card.poster-feature figcaption h3 { font-size: clamp(1.2rem, 2vw, 1.65rem); margin-bottom: .7rem; }
+.geotechnical .gallery-card figcaption h3 { font-size: 1rem; }
+.geotechnical .gallery-card figcaption p { font-size: .95rem; }
+.geotechnical .case-link { display: inline-block; margin: .45rem 1rem .45rem 0; }
+.poster-heading { margin: 2.5rem 0 1rem; }
+.geotechnical .conference-card h4 { font-size: 1rem; }
+.geotechnical .document-links { row-gap: .4rem; }
+@media (max-width: 680px) {
+  .geotechnical .poster-feature { display: block; }
+  .geotechnical .gallery-grid { grid-template-columns: minmax(0,1fr); }
+  .geotechnical .photo-link img, .geotechnical .poster-feature .photo-link img { height: auto; max-height: none; aspect-ratio: auto; }
+  .geotechnical .conference-card { overflow-wrap: anywhere; }
+}
