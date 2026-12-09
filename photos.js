@@ -35,6 +35,15 @@
     close.focus();
   }));
   close.addEventListener('click', () => dialog.close());
+  if (document.querySelector('.testing-main')) {
+    // The close button is the only interactive element in this viewer.
+    dialog.addEventListener('keydown', event => {
+      if (event.key === 'Tab' && !event.ctrlKey && !event.altKey && !event.metaKey) {
+        event.preventDefault();
+        close.focus();
+      }
+    });
+  }
   dialog.addEventListener('click', event => {
     if (event.target !== dialog) return;
     const rect = dialog.getBoundingClientRect();
