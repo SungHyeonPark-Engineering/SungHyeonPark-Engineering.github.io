@@ -16,3 +16,35 @@
   .testing-collection { margin: 2rem 0; }
   .testing-index { gap: .2rem 1rem; }
 }
+
+/* Direct testing gallery and its entry on the two gallery indexes. */
+.conducted-entry { gap: 1.25rem; margin: 0 0 1.5rem; scroll-margin-top: 112px; }
+.conducted-entry span { line-height: 1; font-size: 1.35rem; }
+.conducted-main .back-link { margin: 0 0 1rem; }
+.conducted-main .detail-heading { margin-bottom: 2.25rem; }
+.conducted-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.6rem 2rem;
+  margin-bottom: 2.75rem;
+}
+.test-study { display: flex; flex-direction: column; min-width: 0; border-top: 2px solid var(--accent); }
+.test-study h2 { margin: 1rem 0; font-size: clamp(1.22rem, 1.8vw, 1.45rem); line-height: 1.35; text-wrap: balance; }
+.test-study .research-photo { border: 0; border-radius: 0; }
+.test-study .photo-link { border-radius: 7px; overflow: hidden; }
+.test-study .photo-link:focus-visible { outline-offset: -4px; outline-color: white; box-shadow: inset 0 0 0 6px var(--accent); }
+.test-study .photo-link img { width: 100%; aspect-ratio: 4/3; max-height: none; object-fit: contain; }
+.test-study .research-photo figcaption { padding: .65rem 0 0; }
+.test-study .research-photo h3 { color: var(--muted); font-size: .91rem; font-weight: 400; line-height: 1.5; margin: 0 0 .8rem; }
+.test-study .research-photo p { color: var(--text); font-size: 1rem; line-height: 1.65; margin-bottom: .4rem; }
+.test-study .case-link { align-self: flex-start; margin-top: auto; display: inline-flex; gap: .5rem; align-items: center; min-height: 44px; font-size: .96rem; }
+@media (min-width: 761px) {
+  .test-study { display: grid; grid-template-rows: subgrid; grid-row: span 3; row-gap: 0; }
+  .test-study .case-link { justify-self: start; }
+}
+@media (max-width: 760px) {
+  .conducted-entry { justify-content: space-between; width: 100%; }
+  .conducted-grid { grid-template-columns: 1fr; gap: 1.7rem; margin-bottom: 2rem; }
+  .conducted-main .detail-heading { margin-bottom: 1.6rem; }
+  .conducted-main .detail-question { font-size: 1.05rem; }
+}
