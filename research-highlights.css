@@ -1,5 +1,19 @@
 .research-card-grid .research-note { grid-column: 1 / -1; }
 .research-card-grid .research-note p:last-child { margin-bottom: 0; }
+.selected-research .research-card-image {
+  height: auto;
+  aspect-ratio: 4 / 3;
+}
+.research-card-media { position: relative; margin: 0; }
+.research-card-media .research-card-image img { height: auto; aspect-ratio: 4 / 3; }
+.research-card-media .home-photo-zoom {
+  position: absolute; right: 10px; bottom: 10px;
+  display: grid; place-items: center; width: 44px; height: 44px;
+  border-radius: 50%; background: rgba(10, 30, 48, .87);
+  color: #fff; text-decoration: none; font-size: 1.3rem;
+}
+.research-card-media .home-photo-zoom:hover { background: var(--accent); }
+.research-card-media .home-photo-zoom:focus-visible { outline: 3px solid white; outline-offset: -5px; }
 .conference-heading, #posters { scroll-margin-top: 100px; }
 .conference-grid { grid-template-columns: minmax(0, 1fr); }
 .conference-grid > .conference-card { align-items: center; overflow-wrap: anywhere; }

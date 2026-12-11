@@ -27,15 +27,16 @@
     event.preventDefault();
     trigger = link;
     image.src = link.href;
-    image.alt = link.querySelector('img').alt;
-    title.textContent = link.parentElement.querySelector('h3').textContent;
-    description.textContent = link.parentElement.querySelector('figcaption p').textContent;
+    const card = link.closest('.research-card-media');
+    image.alt = (card || link).querySelector('img').alt;
+    title.textContent = card ? link.dataset.photoTitle : link.parentElement.querySelector('h3').textContent;
+    description.textContent = card ? card.querySelector('figcaption').textContent : link.parentElement.querySelector('figcaption p').textContent;
     dialog.showModal();
     document.body.classList.add('photo-open');
     close.focus();
   }));
   close.addEventListener('click', () => dialog.close());
-  if (document.querySelector('.testing-main')) {
+  if (document.querySelector('.testing-main, .research-card-media')) {
     // The close button is the only interactive element in this viewer.
     dialog.addEventListener('keydown', event => {
       if (event.key === 'Tab' && !event.ctrlKey && !event.altKey && !event.metaKey) {
