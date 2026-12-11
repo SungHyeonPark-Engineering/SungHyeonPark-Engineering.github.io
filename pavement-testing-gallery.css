@@ -58,3 +58,20 @@
   .research-section .study-lead figcaption { padding: 1rem; }
   .research-section > h2, .extra-records > h2 { margin-bottom: .8rem; }
 }
+
+/* Keep the full width of every field, laboratory and specimen photograph. */
+.testing-main .process-grid .photo-link img,
+.testing-main .geotechnical .gallery-grid .photo-link img,
+.testing-main .research-section .study-lead .photo-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #edf1f3;
+}
+.testing-main .research-section .study-lead > .photo-link { align-self: start; }
+.testing-main .geotechnical .specimen-pair { margin-bottom: 1.5rem; }
+.testing-main .specimen-pair .gallery-card { min-width: 0; }
+.photo-dialog img[src$="/binder-tester-publication.jpg"] { max-width: 236px; margin-inline: auto; }
